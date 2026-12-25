@@ -25,7 +25,7 @@ PaperTrail is a standalone markdown viewer/editor built with Avalonia.
 
 ## How to Use
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/SMarentette/PaperTrail.git
 cd PaperTrail
 dotnet restore
 dotnet run --project PaperTrail.csproj
